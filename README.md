@@ -6,13 +6,14 @@ Software engineer with 6+ years building SaaS platforms and enterprise web appli
 
 ## Work
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **Taawoni** | Restructured the platform frontend and improved performance and UX | React, Next.js, Tailwind CSS |
-| **[Mostamer](https://mostamer.net/en)** | Consulting marketplace connecting companies with retired national experts | Vue.js, Nuxt.js |
-| **[EventApp](https://eventapp.events/en/)** | Event management SaaS: organizer platform + attendee app, QR check-in, live polls | Vue.js, Nuxt.js |
-| **BaaB** | Saudi B2B and B2C SaaS platform | Vue.js, Nuxt.js, Tailwind CSS |
-| **Speero Works** | B2B dashboard for car maintenance centers, Laravel API integration | Vue.js, Tailwind CSS |
+| Project | Period | What it is | Stack |
+| --- | --- | --- | --- |
+| **[Taawoni](https://taawoni.com/)** | Feb 2026 – Present | Restructured the platform frontend and improved performance and UX | React, Next.js, Tailwind CSS |
+| **[Mostamer](https://mostamer.net/en)** | Oct 2025 – Jan 2026 | Bootfi product: consulting marketplace connecting companies with retired national experts | Vue.js, Nuxt.js |
+| **[EventApp](https://eventapp.events/en/)** | May 2024 – Jun 2025 | Bootfi product: event management SaaS — organizer platform + attendee app, QR check-in, live polls | Vue.js, Nuxt.js |
+| **[BaaB](https://baab.app/)** | Oct 2022 – Apr 2024 | Saudi B2B and B2C SaaS platform | Vue.js, Nuxt.js, Tailwind CSS |
+| **[Sumaya369](https://sumaya369.net/)** | Feb 2022 – Sep 2022 | E-commerce storefront, admin dashboard and mobile app | Vue.js, Nuxt.js |
+| **[Speero Works](https://www.speero.works/ar)** | Jun 2020 – May 2022 | B2B dashboard for car maintenance centers, Laravel API integration | Vue.js, Tailwind CSS |
 
 > Most work lives in private organization repositories.
 
