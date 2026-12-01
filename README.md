@@ -1,7 +1,6 @@
 # Hi, I'm Mohammed Bahomoddah 👋
  
-**Software Engineer** · Hadramout, Yemen · working remotely with teams in Saudi Arabia
- 
+**Software Engineer**
 I build fast, reliable web products: SaaS platforms, dashboards, landing pages and e-commerce experiences. 6+ years with React, Next.js, Vue.js and Nuxt.js, plus 100+ Salla and Zid store customizations focused on UX and conversion.
  
 - 💼 Senior Frontend Engineer at Taawoni · work account: [@MohBahomoddah](https://github.com/MohBahomoddah)
